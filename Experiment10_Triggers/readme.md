@@ -1,4 +1,4 @@
-# Experiment 10: PL/SQL – Triggers
+[# Experiment 10: PL/SQL – Triggers
 
 ## AIM
 To write and execute PL/SQL trigger programs for automating actions in response to specific table events like INSERT, UPDATE, or DELETE.
@@ -75,3 +75,4 @@ END;
 
 ## RESULT
 Thus, the PL/SQL trigger programs were written and executed successfully.
+](https://github.com/Duraiarasan7/19CS404-DBMS-Lab-Manual/tree/5e494c84f3f7df64906bf58da6c5d9d85a79e951/Experiment9_Procedures)
